@@ -1,1 +1,0 @@
-https://www.figma.com/file/Y4GVrTepriDoMHRtV1giG8/Frontend-Project-Design-Proposal-Draft?node-id=99%3A4774
