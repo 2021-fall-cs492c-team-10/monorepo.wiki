@@ -4,4 +4,6 @@
 # SSL: Nginx Host
 NGINX_HOST="..."
 ```
-3. Root에서 Git Bash로 `yarn dev:s` (`openssh`를 사용하기 위해서)
+3. Root에서 `yarn dev:s` 실행
+* \*NIX 환경에서는 `openssh`가 설치되어 있어야 합니다.
+* Windows에서는 Git Bash를 이용해서 위 command를 실행해 주세요. (`openssh`를 사용하기 위해서)
